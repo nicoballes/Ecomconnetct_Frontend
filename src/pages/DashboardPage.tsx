@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ArrowUpRight, Users, UserPlus, Headset, CircleCheck, ArrowRight, Activity } from 'lucide-react';
+import { ArrowUpRight, Users, UserPlus, Headset, CircleCheck, ArrowRight, Activity, ShieldCheck } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 import api from '../lib/api';
